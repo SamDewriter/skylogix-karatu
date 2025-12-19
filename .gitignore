@@ -1,0 +1,10 @@
+env/
+.env
+pycache
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.sqlite3
+.DS_Store
+.vscode/
